@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <h2>🛒 My Store</h2>
+  <div class="cart-icon">
+    🧺 Cart
+  </div>
+</div>
+
+<!-- Products -->
+<div class="products">
+
+  <!-- Product Template -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+    <h3>Shoes</h3>
+    <p>₹1999</p>
+    <button onclick="addToCart('Shoes')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+    <h3>Phone</h3>
+    <p>₹15999</p>
+    <button onclick="addToCart('Phone')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+    <h3>Laptop</h3>
+    <p>₹45999</p>
+    <button onclick="addToCart('Laptop')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSXROF2OMxSpsFKNXnEApUyL7u4bZKnd7f0-_95K0I-Genw7ox2irdou2ZcyK1Gxt97HRB1SiM4eAJq--1P-zCUHZ_1vR5O">
+    <h3>Watch</h3>
+    <p>₹2999</p>
+    <button onclick="addToCart('Watch')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1580894908361-967195033215">
+    <h3>Headphones</h3>
+    <p>₹1999</p>
+    <button onclick="addToCart('Headphones')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db">
+    <h3>Camera</h3>
+    <p>₹25999</p>
+    <button onclick="addToCart('Camera')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6">
+    <h3>T-Shirt</h3>
+    <p>₹799</p>
+    <button onclick="addToCart('Tshirt')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1598032895397-b9472444bf93">
+    <h3>Backpack</h3>
+    <p>₹1499</p>
+    <button onclick="addToCart('Bag')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9">
+    <h3>Tablet</h3>
+    <p>₹18999</p>
+    <button onclick="addToCart('Tablet')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45">
+    <h3>Monitor</h3>
+    <p>₹12999</p>
+    <button onclick="addToCart('Monitor')">Add to Cart</button>
+  </div>
+
+</div>
+
+<!-- Cart Section -->
+<div class="cart-section">
+  <h3>🧺 Your Cart</h3>
+  <ul id="cartList"></ul>
+  <h3 id="total">Total: ₹0</h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

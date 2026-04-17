@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+  <div class="login-box">
+    <h1>My Store</h1>
+    <p>Login to continue shopping</p>
+
+    <div class="input-group">
+      <input id="email" type="email" required>
+      <label>Email Address</label>
+    </div>
+
+    <div class="input-group">
+      <input id="password" type="password" required>
+      <label>Password</label>
+      <span class="toggle" onclick="togglePassword()">👁️</span>
+    </div>
+
+    <button onclick="login()">Login</button>
+
+    <p class="footer">Demo: admin / 1234</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+function togglePassword() {
+  const pass = document.getElementById("password");
+  pass.type = pass.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>
